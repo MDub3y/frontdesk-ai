@@ -1,0 +1,9 @@
+fastapi==0.109.0
+uvicorn==0.27.0
+redis==5.0.1
+websockets==12.0
+python-multipart==0.0.6
+numpy==1.26.3
+torch --index-url https://download.pytorch.org/whl/cpu 
+langchain-google-genai==0.0.9
+langchain==0.1.4
