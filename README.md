@@ -9,8 +9,17 @@ _Production-grade workspace with shared types, Docker orchestration, and clean s
 
 ## 
 
-
-`frontdesk-ai/ ├── apps/ │   ├── web/              # Next.js 14 (T3 Stack) │   ├── gateway/          # Node.js WebSocket Orchestrator   │   └── ai-engine/        # Python FastAPI AI Brain ├── packages/ │   └── shared/           # TypeScript contracts (Frontend ↔ Backend) ├── docker-compose.yml    # Redis + MongoDB + Services └── package.json          # Turborepo-style workspaces`
+```
+frontdesk-ai/
+├── apps/
+│   ├── web/              # Next.js 14 (T3 Stack)
+│   ├── gateway/          # Node.js WebSocket Orchestrator
+│   └── ai-engine/        # Python FastAPI AI Brain
+├── packages/
+│   └── shared/           # TypeScript contracts (Frontend ↔ Backend)
+├── docker-compose.yml    # Redis + MongoDB + Services
+└── package.json          # Turborepo-style workspaces
+```
 
 ## ✅ What's Built
 
